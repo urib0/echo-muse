@@ -2,6 +2,9 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
 
+    <!-- The Muse Gadget SDK declares minSdk 30; overridden to run on Fire OS 7 (API 28). -->
+    <uses-sdk tools:overrideLibrary="jp.nuits.muse.core,jp.nuits.muse.mediartc,jp.nuits.muse.wakeword" />
+
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
